@@ -30,6 +30,7 @@ Open the repository in Android Studio, install Android SDK 34 and sync Gradle. R
 ## User Flow
 
 ```mermaid
+%%{init: {"theme": "neutral"}}%%
 flowchart TD
     A["Open Grocerly"] --> B["Open or create a shopping list"]
     B --> C["Add goods, quantity and price"]
@@ -42,6 +43,7 @@ flowchart TD
 These logical associations use `listId`. The Room entity declarations do not enforce them as foreign keys. The goods catalog supplies item names.
 
 ```mermaid
+%%{init: {"theme": "neutral"}}%%
 erDiagram
     LIST_BELANJA ||--o{ ITEM_BELANJA : "groups by listId"
     LIST_BELANJA ||--o{ PURCHASE : "groups by listId"
